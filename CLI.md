@@ -16,4 +16,4 @@ to change configuration parameter with name `wifi` to `1` , your should type `se
 prints config parameter value
 - **system** *action* *[parameter]* 
 `restart` to restart device with optional parameter delay in seconds. 
-- **power** `on`/`off` without param or `status` to display current power state.
+- **power** `on`/`off`, without param or `status` to display current power state.

@@ -1,7 +1,8 @@
-## CLI
-### Serial or Telnet connection with terminal
-To start cli you should send `Line Feed`, usually to do this press `ENTER`. The cli command prompt should appear on the screen , when done to exit from cli press `ESC` twice.
-###  Commands: 
+### Start shell session
+To start command shell you should send `Line Feed`, usually to do this press `ENTER`. The shell prompt should appear on the screen, 
+### End shell session 
+press `ESC` twice.
+### Commands: 
  - **help**
 to list available commands, they are: `print`, `rm`, `show`, `set`, `get`, `system`
 - **print** *file*

@@ -15,8 +15,5 @@ to change configuration parameter with name `wifi` to `1` , your should type `se
  - **get** *parameter*
 prints config parameter value
 - **system** *action* *[parameter]* 
-`save` with parameter `config`, will store your runtime config to flash memory. 
-`load` with parameter `config`, to reload early stored config 
-`reset` with parameter `config`, to reset the config with "factory defaults"
 `restart` to restart device with optional parameter delay in seconds. 
-- **power** with value `on` and `off`, switches output power, without param - display power state.
+- **power** `on`/`off` without param or `status` to display current power state.

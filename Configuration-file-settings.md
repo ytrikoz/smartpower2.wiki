@@ -1,5 +1,7 @@
-## wifi 
-Wi-Fi mode, 0 - off, 1 - station mode, 2 - softap mode, 3 - combine station and softap mode. 
+Configuration file is plain text file.
+The syntax of the `etc/main` is as follows: each line is in based on simple name and value pairs form `parameter="value"`.
+## wifi
+WiFi mode, 0 - off, 1 - station mode, 2 - softap mode, 3 - combine station and softap mode. 
 default: 2
 ### ssid
 Wi-Fi AP name for station mode.

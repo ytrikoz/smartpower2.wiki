@@ -18,13 +18,13 @@ The syntax of the `etc/main` is as follows: each line is in based on simple name
 * 1 - Dynamically obtained through DHCP
 * 0 - DHCP disabled
 ### When disabling DHCP (using a static IP instead) enter your network parameters to
-`ipaddr=""`
+`ipaddr="192.168.1.4"`
 
-`netmask=""`
+`netmask="255.255.255.0"`
 
-`gateway=""`
+`gateway="192.168.1.1"`
 
-`dns=""`
+`dns="192.168.1.1"`
 ### Wireless and network settings for AP mode (similar to that described)
 `ap_ssid="SmartPower2"`
 

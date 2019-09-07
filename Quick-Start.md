@@ -1,23 +1,40 @@
-Welcome to the smartpower2 wiki!
+## Manage the wireless network connections.
 
-Manage the connection to your existing wifi network
+### Station mode:
+`set wifi 1`
 
-`config ssid` SSID
+`set ssid LocalNetwork`
 
-`config passwd` Password
+`set passwd Password`
 
-`config dhcp 1`
+`set dhcp 1`
 
-to setup smartpower2 parameters in ap mode
+`config apply`
 
-`config ap_ssid` SmartPower2
+### Access point mode:
+`set wifi 2`
 
-`config ap_passwd` 12345678
+`set ap_ssid SmartPower2`
 
-`config ap_ipaddr` 192.168.4.1
+`set ap_passwd 12345678`
 
+`set ap_ipaddr 192.168.4.1`
 
-then type `config wifi 1` (sta) or `config wifi 2` (ap) to select desired mode 
-`system save config` to save and `system restart` to apply.
+`config apply`
 
-To list all configurable parameters see config file.
+### Combined STA and AP mode:
+`set wifi 3`
+
+`set ssid LocalNetwork`
+
+`set passwd Password`
+
+`set dhcp 1`
+
+`set ap_ssid SmartPower2`
+
+`set ap_passwd 12345678`
+
+`set ap_ipaddr 192.168.4.1`
+
+`config apply`

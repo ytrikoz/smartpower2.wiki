@@ -34,7 +34,7 @@ The syntax of the `etc/main` is as follows: each line is in based on simple name
 
 ### Output voltage
 `voltage="5.0"`
-
+* Should be between 4.0 and 6.0 volts, or 11.0 and 13.0 volts
 ### Output power state when input DC connected
 `bootpwr="0"`
 * 0 - off

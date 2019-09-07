@@ -1,4 +1,4 @@
-### Syntax: 
+### Syntax
 `config [action]`
 
 ### action

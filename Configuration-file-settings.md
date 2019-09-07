@@ -1,38 +1,67 @@
 Configuration file is plain text file.
-The syntax of the `etc/main` is as follows: each line is in based on simple name and value pairs form `parameter="value"`.
-## wifi
-WiFi mode, 0 - off, 1 - station mode, 2 - softap mode, 3 - combine station and softap mode. 
-default: 2
-### ssid
-Wi-Fi AP name for station mode.
-default: MyNetwork
-### passwd
-Wi-Fi password for station mode.
-default: SomePassword
-### dhcp
-1 - Use DHCP for station mode, 0 - DHCP off.
-default: 1
-### ipaddr, netmask, gateway, dns
-Network settings for station mode (used if DHCP off).
-### ap_ssid, ap_passwd, ap_ipaddr
-Network settings for ap mode.
-### voltage
-Output voltage
-### bootpwr
-Output power state on start 0 - off, 1 - on, 2 - last state.
-### login, password
-Not used yet
-### time_zone
-Your time zone -12...+12 hours.
-### twp
-Wi-Fi power 0 - 82 (100%).
-default: 82
-### ntp_sync
-Interval between time syncs in seconds.
-default: 3600 seconds
-### ntp_pool
-NTP pool or time server dns/ip.
-default: pool.ntp.org
-### time_backup
-Interval between saving clock to flash in seconds.
-default: 3600
+The syntax of the `etc/main` is as follows: each line is in based on simple name (parameter key) and value pairs form `name="value"`.
+***
+### Wi-Fi operation mode
+`wifi="2"`
+* 0 - Off
+* 1 - Station mode (client)
+* 2 - AP mode (access point)
+* 3 - Using the combined Station + AP mode, the same wireless channel will be used for both
+### Wireless network in station mode
+`ssid="LocalNetwork"`
+* identifier (name) which network to join
+
+`passwd="Password"`
+* password to network
+### IP address for station mode
+`dhcp="1"`
+* 1 - Dynamically obtained through DHCP
+* 0 - DHCP disabled
+### When disabling DHCP (using a static IP instead) enter your network parameters to
+`ipaddr=""`
+
+`netmask=""`
+
+`gateway=""`
+
+`dns=""`
+### Wireless and network settings for AP mode (similar to that described)
+`ap_ssid="SmartPower2"`
+
+`ap_passwd="12345678`
+
+`ap_ipaddr="192.168.4.1"`
+
+### Output voltage
+`voltage="5.0"`
+
+### Output power state when input DC connected
+`bootpwr="0"`
+* 0 - off
+* 1 - on
+* 2 - last state as before input DC lost
+
+### Your time zone
+`time_zone="3"`
+* UTC offset -12...+12 in hours
+
+### Wireless transmitter power
+`twp="82"`
+* from 0 to 82 (100%)
+
+### NTP pool or local network time server
+`ntp_pool="pool.ntp.org"`
+* use dns name or ip address
+
+### Sync interval for NTP client
+`ntp_sync="3600"`
+* in seconds, between tries, if equal to zero - disabled 
+
+### Interval between storing current (obtained via NTP) time to flash memory
+`time_backup="3600"`
+* in seconds, if equal to zero - disabled 
+
+### Save total consumption to flash memory
+`store_wh="0"`
+* 1 - enabled
+* 0 - disabled

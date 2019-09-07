@@ -1,6 +1,7 @@
+## etc/main
 Configuration file is plain text file.
 The syntax of the `etc/main` is as follows: each line is in based on simple name (parameter key) and value pairs form `name="value"`.
-***
+
 ### Wi-Fi operation mode
 `wifi="2"`
 * 0 - Off
